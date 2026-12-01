@@ -10,7 +10,7 @@ export default async function Home() {
 
   return (
     <main>
-      <h1>Gestion des étudiants</h1>
+      <h1>Plateforme de gestion des étudiants</h1>
       <StudentForm />
       <table border={1} cellPadding={8} style={{ borderCollapse: "collapse", width: "100%" }}>
         <thead>
